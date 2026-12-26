@@ -118,7 +118,7 @@ AppSecret 相当于机器人的密码，不要发给别人，也不要发到群�
 - 在普通 Bot 上绑定的账号不会自动带过来，需要在官方机器人上重新绑定
 - 每个机器人的 QID 都不同，换一个 AppID 后也要重新绑定
 
-使用需要 Suite 或 MySekai 数据的功能时，请先发送 `/查qid` 得到 QID，再按[绑定 QQ 官方 Bot 教程](/toolbox-tutorial/qqofficial-guide)在 Haruki 工具箱中授权。
+使用需要 Suite 或 MySekai 数据的功能时，请先向你自己的机器人发送 `/查qid` 得到 QID，再按[绑定 QQ 官方 Bot 教程](/toolbox-tutorial/qqofficial-guide)在 Haruki 工具箱中授权。那篇教程以“宵崎奏”为例，请跳过其中获取用户 ID 的一步，填写你自己的机器人返回的 QID。
 
 ## 与普通 Bot 的差别
 

@@ -145,10 +145,14 @@ def install() -> None:
 在你的程序里，创建 Client 之前调用它：
 
 ```python
+import asyncio
+
 import botpy
 import haruki_relay
 
 haruki_relay.install()
+# Python 3.14 起必须先创建事件循环，否则创建 Client 时会报错
+asyncio.set_event_loop(asyncio.new_event_loop())
 
 client = MyClient(intents=botpy.Intents(public_messages=True))
 client.run(appid="102000001", secret="你的 AppSecret")
