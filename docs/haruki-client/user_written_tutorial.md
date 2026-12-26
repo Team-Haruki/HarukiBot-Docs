@@ -20,7 +20,7 @@
 
 + **分布式群是获取/询问bot部署相关内容的，请不要一进去就使用群里的bot**
 
-+ **请勿将HarukiClient用于QQ官方机器人！这会导致Haruki Cloud的绑定数据异常！**
++ **请勿通过OneBot转换工具把QQ官方机器人接到HarukiClient！这会导致Haruki Cloud的绑定数据异常！** 需要使用QQ官方机器人时，请按[接入QQ官方机器人](/haruki-client/qq-official)配置
 
 :::
 

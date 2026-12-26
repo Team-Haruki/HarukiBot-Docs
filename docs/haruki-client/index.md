@@ -40,7 +40,7 @@ Windows版本并非单文件，因此需要进行**解压缩**
 
 + 客户端注册过程中要求你填写的QQ号为**你本人的QQ号**，而非**你使用Bot的账号**
 + **请不要把Bot账号拉进群！**
-+ **请勿将HarukiClient用于QQ官方机器人**
++ 接入QQ官方机器人时请使用[专门的接入方式](/haruki-client/qq-official)，**请勿通过OneBot转换工具接入**
 
 :::
 ## 配置客户端
@@ -57,6 +57,7 @@ credential: "" # 你的HarukiClient的登录凭证，应为很长一串JWT字符
 :::
 
 ## 配置Bot端
+使用QQ官方机器人时不需要Bot端，请直接看[接入QQ官方机器人](/haruki-client/qq-official)  
 你可以考虑使用`LLBot`, `NapCat`等OneBot客户端的`反向WebSocket`连接到Bot端  
 本文不再赘述相关配置  
 如果你不会如何配置，可以在客户端用户群内向群友提问
