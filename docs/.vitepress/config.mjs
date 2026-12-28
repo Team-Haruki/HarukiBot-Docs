@@ -77,6 +77,24 @@ export default defineConfig({
           ]
         }
       ],
+      '/haruki-client/': [
+        {
+          text: 'HarukiClient',
+          items: [
+            { text: '部署文档', link: '/haruki-client/' },
+            { text: '详细教程（群友编写）', link: '/haruki-client/user_written_tutorial' }
+          ]
+        },
+        {
+          text: 'QQ 官方机器人',
+          items: [
+            { text: '准备与配置', link: '/haruki-client/qq-official' },
+            { text: 'WebSocket 接入', link: '/haruki-client/qq-official-websocket' },
+            { text: '转发接入', link: '/haruki-client/qq-official-relay' },
+            { text: 'Webhook 接入', link: '/haruki-client/qq-official-webhook' }
+          ]
+        }
+      ],
       '/haruki-proxy/': [
         {
           text: 'HarukiProxy',

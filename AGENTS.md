@@ -9,7 +9,8 @@
   - `new-features.md`：新功能速递，按日期（`## YYYY-MM-DD`）倒序追加。
   - `components/`：`ChatBox.vue`（页面内 `<script setup>` 里自行 import）、`CollapseBox.vue` 和 `ClassicCollapseBox.vue`（在主题里全局注册）。
 - `docs/changelog/`：`cloud.md`（只记录到 v2.0.9，之后指向 Haruki Cloud 的 GitHub Releases）和 `client.md`。
-- `docs/haruki-client/`：自建 Bot 的客户端部署文档；`user_written_tutorial.md` 是群友写的详细版。
+- `docs/haruki-client/`：自建 Bot 的客户端部署文档，侧边栏在 `themeConfig.sidebar['/haruki-client/']`；`user_written_tutorial.md` 是群友写的详细版。
+  - `qq-official.md`（QQ 官方机器人的准备与共用配置）、`qq-official-websocket.md`、`qq-official-relay.md`、`qq-official-webhook.md`（三种接入方式）。共用内容只写在第一篇，其他三篇链接过去。
 - `docs/haruki-proxy/`：HarukiProxy 抓包教程，侧边栏在 `themeConfig.sidebar['/haruki-proxy/']`，新增页面时同步加进去。
   - `index.md`：抓包方式索引，按设备列出各方法并链接到具体教程，也放 V3 桌面版下载和 `pc-v3.md` 入口；新增方法时在表格里加一行。
   - `pc-v3.md`（V3 Windows 桌面版，MuMu 模拟器）、`android.md`（V3 + 光速虚拟机）、`android-india.md`（V3 免安装证书，免 Root）。
