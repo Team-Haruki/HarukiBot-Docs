@@ -95,16 +95,37 @@ chmod +x haruki-client
 
 :::
 
-###准备就绪后可尝试启动客户端，如果没有问题会显示类似如下的日志（节选，按默认配置，控制 API 与 OneBot 共用 8111 端口）:
+###准备就绪后可尝试启动客户端，如果没有问题会显示类似如下的日志（节选，按默认配置）:
 
 ```text
-[2026-09-04 12:00:00.000][INFO][main] ========================= Haruki Client v3.0.0 =========================
-[2026-09-04 12:00:00.000][INFO][main] Powered by Haruki Dev Team
-[2026-09-04 12:00:00.100][INFO][main] starting Haruki-Client: work_dir=., driver_mode=ws_server, driver_target=0.0.0.0:8111
-[2026-09-04 12:00:00.500][INFO][main] runtime startup completed
-[2026-09-04 12:00:00.500][INFO][main] control api route mounted on onebot websocket server at http://0.0.0.0:8111/haruki_client/controller
-[2026-09-04 12:00:00.500][INFO][main] onebot websocket server starting on ws://0.0.0.0:8111/ws
+[2026-12-29 12:00:00.000][INFO][main] ========================= Haruki Client v3.3.0 =========================
+[2026-12-29 12:00:00.000][INFO][main] Powered by Haruki Dev Team
+[2026-12-29 12:00:00.100][INFO][main] starting Haruki-Client: work_dir=., driver_mode=ws_server, driver_target=127.0.0.1:8111
+[2026-12-29 12:00:00.400][INFO][runtime] cloud authentication and command refresh completed
+[2026-12-29 12:00:00.500][INFO][main] runtime startup completed
+[2026-12-29 12:00:00.500][INFO][main] onebot websocket server starting on ws://127.0.0.1:8111/ws
 ```
+
+::: tip
+
+从 v3.3.0 起，压缩包里的 `configs.yaml` 默认只接受本机连接（`host: 127.0.0.1`），并默认关闭控制 API（`controlApiPort: 0`）。升级时继续使用原来的 `configs.yaml` 则不受影响。
+
+- Bot 端（NapCat、LLOneBot 等）和客户端在同一台机器上直接运行时，不需要改动
+- Bot 端在别的机器上，或者在 Docker 容器里时，把 `host` 改成 `0.0.0.0`，否则 Bot 端连不上客户端
+- 需要控制 API 时，把 `controlApiPort` 改成端口号（可以和 `port` 相同），并设置 `controlApiAccessToken`
+
+:::
+
+::: warning
+
+如果日志里出现 `Haruki Cloud refused the login`，说明 Haruki Cloud 拒绝了登录，Bot 不会响应指令：
+
+- 后面是 `(HTTP 400)`：检查 `configs.yaml` 里的 `botId` 和 `credential` 是否填对，以及电脑的系统时间是否准确
+- 后面是 `(HTTP 403)`：确认使用的是从发布页下载的最新版本；仍然不行请联系我们
+
+改好之后请**重启客户端**。客户端被拒后也会自己重试，但间隔会越来越长（最长 30 分钟），日志里的 `next attempt in ...s` 是距离下一次尝试的秒数。
+
+:::
 
 **客户端的配置告一段落，请不要关闭。接下来进入Bot端部署**
 

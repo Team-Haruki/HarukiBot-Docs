@@ -27,7 +27,7 @@ qqOfficial:
 启动后看到 `qq official gateway is online (READY)`，就表示机器人已经上线：
 
 ```text
-[INFO][main] starting Haruki-Client: work_dir=., driver_mode=qq_official, driver_target=0.0.0.0:8111
+[INFO][main] starting Haruki-Client: work_dir=., driver_mode=qq_official, driver_target=127.0.0.1:8111
 [INFO][main] runtime startup completed
 [INFO][main] qq official gateway session starting: app_id=102000001
 [INFO][qq_official] qq official gateway is online (READY)
